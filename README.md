@@ -10,4 +10,4 @@ No DOCUCOM code, screenshots, client names or data in this repo.
 | 2026-11 | Grade School | Todo | katas/2026-11-grade-school |
 | 2026-11 | Clock | Todo | katas/2026-11-clock |
 | 2026-11 | Monthly report | Due 30 Nov | reports/2026-11.md |
-| 2026-11 | freeCodeCamp TypeScript (3 days) | Day 1 in progress | notes/2026-11-freecodecamp-typescript |
+| 2026-11 | freeCodeCamp TypeScript (3 days) | Day 2 in progress | notes/2026-11-freecodecamp-typescript |
